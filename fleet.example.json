@@ -1,0 +1,1 @@
+[{"host":"django-prod","version":"5.2.19"},{"host":"django-staging","version":"6.1.4"},{"host":"django-app","project_dir":"/srv/myapp"}]
